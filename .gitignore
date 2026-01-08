@@ -1,0 +1,10 @@
+.idea
+conf
+odoo
+enterprise
+venv
+__pycache__
+.venv
+.env
+env
+.vscode
